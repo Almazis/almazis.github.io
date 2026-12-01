@@ -1,0 +1,6 @@
+/* Keep publication tags below the title and authors instead of over the title. */
+.hextra-card-subtitle + .hextra-card-tag {
+  position: static;
+  align-self: flex-end;
+  margin: 0 1rem 1rem;
+}
