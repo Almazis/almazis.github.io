@@ -1,0 +1,14 @@
+{{- $link := .Get "link" -}}
+{{- $title := .Get "title" -}}
+{{- $authors := .Get "authors" -}}
+{{- $note := .Get "note" -}}
+{{- $noteLink := .Get "noteLink" -}}
+<div class="hextra-card publication-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:bg-transparent hx:shadow-xs hx:text-current hx:dark:border-neutral-800 hx:hover:border-gray-300 hx:hover:bg-slate-50 hx:hover:shadow-md hx:dark:hover:border-neutral-700 hx:dark:hover:bg-neutral-900 hx:transition-all hx:duration-200">
+  <a class="publication-card-title hx:flex hx:font-semibold hx:pt-4 hx:px-4 hx:text-gray-700 hx:dark:text-neutral-200" href="{{ $link }}" target="_blank" rel="noreferrer">{{ $title }}</a>
+  <div class="hextra-card-subtitle hx:text-sm hx:font-normal hx:text-gray-500 hx:dark:text-gray-400 hx:px-4 hx:mt-2">{{ $authors }}</div>
+  <div class="publication-card-footnote hx:px-4 hx:mt-2"><a href="{{ $noteLink }}" target="_blank" rel="noreferrer">{{ $note }}</a></div>
+  <div class="publication-card-tags hx:px-4 hx:mb-4">
+    {{- partial "shortcodes/badge.html" (dict "content" (.Get "tag1") "color" (.Get "tag1Color") "border" true) -}}
+    {{- partial "shortcodes/badge.html" (dict "content" (.Get "tag2") "color" (.Get "tag2Color") "border" true) -}}
+  </div>
+</div>

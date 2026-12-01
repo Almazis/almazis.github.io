@@ -4,3 +4,30 @@
   align-self: flex-end;
   margin: 0 1rem 1rem;
 }
+
+.publication-card-title {
+  text-decoration: none;
+}
+
+.publication-card-title:hover,
+.publication-card-footnote a:hover {
+  text-decoration: underline;
+}
+
+.publication-card-footnote {
+  color: var(--hx-color-gray-500);
+  font-size: 0.875rem;
+}
+
+.publication-card-footnote a {
+  color: inherit;
+}
+
+.publication-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  margin-top: auto;
+  padding-top: 1rem;
+}
